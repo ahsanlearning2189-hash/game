@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game X | Premium Gaming & Live Arcade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="grid-bg"></div>
+    <div class="neon-blur-pink"></div>
+    <div class="neon-blur-cyan"></div>
+
+    <div id="dev-overlay" class="dev-overlay">
+        <div class="dev-terminal">
+            <p>> SYSTEM: INITIALIZING GAME X ARCHITECTURE...</p>
+            <p class="syntax">> CORE_ENGINE: INJECTING VANILLA_JS_V3_STABLE</p>
+            <p>> STATUS: <span class="pulse-text">COMPILING PRO GRAPHICS ENGINE...</span></p>
+        </div>
+        <div class="dev-center">
+            <h1 class="glitch-text">GAME X</h1>
+            <p>ENTER THE NEXT GENERATION OF GAMING PLATFORMS</p>
+            <button onclick="closeDevMode()">INITIALIZE INTERFACE</button>
+        </div>
+        <div class="dev-footer">LOG_FILE: MAY_2026_PRO // PRODUCTION</div>
+    </div>
+
+    <header>
+        <div class="logo">GAME <span>X</span></div>
+        <nav>
+            <button class="nav-btn active" onclick="navigateTo('home')">HOME</button>
+            <button class="nav-btn" onclick="navigateTo('games')">GAMES & ARCADE</button>
+            <button class="nav-btn" onclick="navigateTo('intel')">X-INTEL</button>
+            <button class="nav-btn dev-trigger" onclick="openDevMode()">[ DEV AGENT ]</button>
+        </nav>
+    </header>
+
+    <div class="page-wrapper">
+
+        <section id="page-home" class="page-section active">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <span class="badge">SYSTEM STATUS // ONLINE</span>
+                    <h1 class="hero-title">THE FUTURE OF <br><span class="gradient-text">PRO GAMING</span></h1>
+                    <p class="hero-desc">Experience lightning-fast response times, curated next-gen titles, and highly responsive tactical interfaces built strictly for elite players.</p>
+                    <div class="btn-group">
+                        <button class="btn btn-primary" onclick="navigateTo('games')">EXPLORE SHOWCASE</button>
+                        <button class="btn btn-secondary" onclick="navigateTo('intel')">VIEW TECH SPECS</button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-card">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=800" alt="Hero Game">
+                        <div class="card-tag">SYSTEM CORE V.3</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="page-games" class="page-section">
+            
+            <div class="games-layout">
+                <div class="content-side">
+                    <div id="project-id" class="badge">Active Project // 01</div>
+                    <h1 id="game-title" class="main-title">CYBERPUNK X</h1>
+                    <p id="game-tagline" class="tagline">"Born from the neon streets."</p>
+                    <p id="game-desc" class="description">
+                        Next-gen open-world RPG experience with ultra ray-tracing features. Engineered for premium response times.
+                    </p>
+                    <div class="btn-group">
+                        <a href="#live-arcade-anchor" class="btn btn-primary" style="text-decoration:none; text-align:center;">SCROLL TO LIVE GAME ↓</a>
+                    </div>
+                </div>
+
+                <div class="slider-side">
+                    <div class="main-display">
+                        <div class="tech-info">
+                            <p>SYS_STATUS: READY</p>
+                            <p>RENDER: LAYER_2_ANIM</p>
+                            <p>FPS: 144 // LATENCY: 2MS</p>
+                        </div>
+                        <img id="main-img" src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=800" alt="Game Showcase">
+                    </div>
+
+                    <div class="tabs-container">
+                        <div class="tab active" onclick="switchGame(0)">
+                            <span class="tab-num">01 //</span>
+                            <h3>CYBERPUNK X</h3>
+                        </div>
+                        <div class="tab" onclick="switchGame(1)">
+                            <span class="tab-num">02 //</span>
+                            <h3>CHILE 20</h3>
+                        </div>
+                        <div class="tab" onclick="switchGame(2)">
+                            <span class="tab-num">03 //</span>
+                            <h3>PHANTOM SQUAD</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="section-divider" id="live-arcade-anchor">
+
+            <div class="arcade-section-layout">
+                <div class="arcade-details text-center">
+                    <span class="badge color-pink">GAME X EMBEDDED ARCADE</span>
+                    <h2 class="arcade-title">ARCADE LAB: <span class="text-neon-cyan">X-SHIELD INVADERS</span></h2>
+                    <p class="arcade-instructions">
+                        Controls: Use <b class="text-white">LEFT / RIGHT ARROWS</b> (or A/D) to move. Press <b class="text-white">SPACEBAR</b> to shoot lasers!
+                    </p>
+                    
+                    <div class="score-board">
+                        <div>ARCADE MATRIX SCORE: <span id="game-score" class="text-neon-pink">000</span></div>
+                        <div>ENGINE_CORE: <span class="text-neon-cyan">HTML5_CANVAS_60FPS</span></div>
+                    </div>
+                    <button class="btn btn-primary start-game-btn" onclick="startArcadeGame()">START / RESTART GAME</button>
+                </div>
+
+                <div class="game-window-wrapper">
+                    <div id="canvas-container">
+                        <canvas id="arcadeCanvas" width="600" height="400"></canvas>
+                        
+                        <div id="game-screen-overlay" class="game-overlay-screen">
+                            <h2 id="overlay-title">SYSTEM READY</h2>
+                            <p id="overlay-subtitle">Click the "START GAME" button above to deploy your interceptor ship.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="page-intel" class="page-section">
+            <div class="intel-header">
+                <span class="badge">DATABANK CORE</span>
+                <h2>GAME X HARDWARE INTEGRATION</h2>
+            </div>
+            <div class="intel-grid">
+                <div class="intel-card">
+                    <div class="intel-icon">⚡</div>
+                    <h3>Ultra Low Latency</h3>
+                    <p>Optimized vanilla network protocols reducing hit-registration lag to absolute zero.</p>
+                </div>
+                <div class="intel-card">
+                    <div class="intel-icon">🛡️</div>
+                    <h3>Anti-Cheat Core</h3>
+                    <p>Kernel-level processing protection algorithms integrated into all core gaming systems.</p>
+                </div>
+                <div class="intel-card">
+                    <div class="intel-icon">🌀</div>
+                    <h3>Dynamic Scaling</h3>
+                    <p>Real-time visual assets adapt flawlessly to any screen resolution without performance drops.</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <div>DESIGNED FOR PRO GAMERS // HIGH PERFORMANCE DRIVERS ACTIVE</div>
+        <div class="status-live">
+            <span class="live-dot"></span>
+            ALL ENGINE CORE CHANNELS OPERATIONAL // © GAME X 2026
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
